@@ -8,3 +8,14 @@ Unless we are working with a framework, or cms like Drupal or Wordpress, that ha
 ##Structure
 The structure of the style sheet is key for the subsequent maintenance, over the years we have created an internal mini framework that has allowed us to create a base structure that serves as boilerplate.
 (See Sass Project kickstart repository) We are checking if this structure should not be replaced by compass, to take advantage of its already traveled path.
+
+##Naming conventions
+Esto aplica tanto a nombre de archivos como a selectores dentro de los archivos de sass.
+
+**Choosing names:** Names should be descriptive, generic when possible and above all should serve to self document. As a rule of thumb when it is necessary to add a comment above a selector means that a good name has not been chosen.
+
+**Separate words only with dashes:** As our two main languages ​​php and javascript do not accept dashes in variable names, it is a good difference to use our class names with dashes. This is also consistent with the properties of css since they use dashes to separate words. Sass variables when they contain more than one word use dashes (note that sass does not differentiate between dash and underscore for variable names http://justnorris.com/dashes-and-underscores-in-sass-scss/ )
+
+**When using underscores:** Only use underscores to prefix scss files names, to prevent the compiler from generating css files for them.
+
+
