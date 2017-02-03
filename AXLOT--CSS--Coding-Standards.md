@@ -7,11 +7,14 @@ Unless we are working with a framework, or cms like Drupal or Wordpress, that ha
 
 ##Structure
 The structure of the style sheet is key for the subsequent maintenance, over the years we have created an internal mini framework that has allowed us to create a base structure that serves as boilerplate.
-(See Sass Project kickstart repository) We are checking if this structure should not be replaced by compass, to take advantage of its already traveled path.
+(See Sass Project kickstart repository) We are checking if this structure should not be replaced by compass, to take advantage of its already traveled path. 
+**When you are extending the base structure always remember:**
 
-####Organize Elements on the Stylesheet from Top to Bottom. This also applies to included sass files in the main sass file.
+* Organize Elements on the Stylesheet from Top to Bottom. This also applies to included sass files in the main sass file.
 
-####Order properties inside the selectors in Alphabetical order
+* Order properties inside the selectors in Alphabetical order.
+
+* Always group selectors that have the same properties, and write additional rules for that little differences. Avoiding redundancy helps maintenance. 
 
 ##Naming conventions
 This applies both to file names and to selectors within sass files.
