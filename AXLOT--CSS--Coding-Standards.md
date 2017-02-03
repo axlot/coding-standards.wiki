@@ -10,7 +10,7 @@ The structure of the style sheet is key for the subsequent maintenance, over the
 (See Sass Project kickstart repository) We are checking if this structure should not be replaced by compass, to take advantage of its already traveled path.
 
 ##Naming conventions
-Esto aplica tanto a nombre de archivos como a selectores dentro de los archivos de sass.
+This applies both to file names and to selectors within sass files.
 
 **Choosing names:** Names should be descriptive, generic when possible and above all should serve to self document. As a rule of thumb when it is necessary to add a comment above a selector means that a good name has not been chosen.
 
