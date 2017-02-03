@@ -16,6 +16,6 @@ This applies both to file names and to selectors within sass files.
 
 **Separate words only with dashes:** As our two main languages ​​php and javascript do not accept dashes in variable names, it is a good difference to use our class names with dashes. This is also consistent with the properties of css since they use dashes to separate words. Sass variables when they contain more than one word use dashes (note that sass does not differentiate between dash and underscore for variable names http://justnorris.com/dashes-and-underscores-in-sass-scss/ )
 
-**When using underscores:** Only use underscores to prefix scss files names, to prevent the compiler from generating css files for them.
+**When to use underscores:** Only use underscores to prefix scss files names, to prevent the compiler from generating css files for them.
 
 
