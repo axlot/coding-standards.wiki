@@ -26,3 +26,5 @@ This applies both to file names and to selectors within sass files.
 **When to use underscores:** Only use underscores to prefix scss files names, to prevent the compiler from generating css files for them.
 
 ###Sass Specific coding standards
+
+Coming Soon.
